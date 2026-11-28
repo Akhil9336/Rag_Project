@@ -1,0 +1,23 @@
+[project]
+name = "rag-crash-course"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Akhil9336", email = "akhilydv786@gmail.com" }
+]
+requires-python = ">=3.14"
+dependencies = [
+    "actian-vectorai-client==1.0.3",
+    "openai>=3.60.0",
+    "python-dotenv>=1.2.4",
+    "rank-bm25>=0.2.2",
+    "sentence-transformers>=6.3.0",
+]
+
+[project.scripts]
+rag-crash-course = "rag_crash_course:main"
+
+[build-system]
+requires = ["uv_build>=0.12.10,<0.13.0"]
+build-backend = "uv_build"
